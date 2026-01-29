@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Réserver un essai Ford</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Réservez votre essai Ford</h1>
+    <p>Essayez une Ford neuve ou d’occasion gratuitement</p>
+    <a href="reservation.html" class="btn">Réserver un essai</a>
+</header>
+
+<section class="models">
+    <h2>Modèles disponibles</h2>
+    <div class="model-list">
+        <div class="model">Ford Fiesta</div>
+        <div class="model">Ford Focus</div>
+        <div class="model">Ford Puma</div>
+        <div class="model">Ford Kuga</div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 – Service de réservation d’essai automobile</p>
+</footer>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Réservation essai Ford</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Réserver un essai</h1>
+
+<form id="reservationForm">
+
+    <label>Type de véhicule</label>
+    <select required>
+        <option value="">Choisir</option>
+        <option>Neuf</option>
+        <option>Occasion</option>
+    </select>
+
+    <label>Modèle Ford</label>
+    <select required>
+        <option value="">Choisir</option>
+        <option>Fiesta</option>
+        <option>Focus</option>
+        <option>Puma</option>
+        <option>Kuga</option>
+    </select>
+
+    <label>Date souhaitée</label>
+    <input type="date" required>
+
+    <label>Heure souhaitée</label>
+    <input type="time" required>
+
+    <label>Nom</label>
+    <input type="text" required>
+
+    <label>Prénom</label>
+    <input type="text" required>
+
+    <label>Email</label>
+    <input type="email" required>
+
+    <label>Téléphone</label>
+    <input type="tel" required>
+
+    <label>Ville / Concession</label>
+    <input type="text" placeholder="Ex : Ford Paris" required>
+
+    <button type="submit" class="btn">Envoyer la demande</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+    color: #333;
+}
+
+.header {
+    background: #003478;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #ffcc00;
+    color: #000;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.models {
+    padding: 40px;
+    text-align: center;
+}
+
+.model-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.model {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 150px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+form {
+    max-width: 500px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+document.getElementById("reservationForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Votre demande d’essai a bien été envoyée. Un conseiller vous contactera rapidement.");
+    this.reset();
+});
